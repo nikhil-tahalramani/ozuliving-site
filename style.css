@@ -1,0 +1,15 @@
+:root{--ink:#1D2F53;--paper:#F6F3EC;--muted:#5B6478}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Futura,"Century Gothic","Avenir Next",Avenir,system-ui,sans-serif;line-height:1.6}
+a{color:var(--ink)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,5vw,64px)}
+.mark{font-size:clamp(96px,22vw,280px);font-weight:500;letter-spacing:-0.03em;line-height:.9;margin:0}
+.line{font-size:clamp(20px,2.6vw,30px);max-width:24ch;margin:24px 0 0}
+.foot{display:flex;flex-wrap:wrap;gap:20px 32px;font-size:15px;color:var(--muted)}
+.foot a{color:var(--muted)}
+.doc{max-width:68ch;margin:0 auto;padding:clamp(24px,5vw,64px)}
+.doc .brand{font-size:40px;font-weight:500;text-decoration:none;letter-spacing:-0.02em}
+.doc h1{font-size:30px;font-weight:500;margin:40px 0 4px}
+.doc h2{font-size:19px;font-weight:600;margin:32px 0 4px}
+.doc p,.doc li{font-size:17px}
+.doc .date{color:var(--muted);font-size:15px;margin:0}
